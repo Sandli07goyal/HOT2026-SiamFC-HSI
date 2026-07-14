@@ -1,0 +1,22 @@
+# Dataset
+dataset/
+
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Trained weights
+*.pt
+*.pth
+
+# Outputs
+submission.csv
+
+# macOS
+.DS_Store
+
+# Environment
+.env
